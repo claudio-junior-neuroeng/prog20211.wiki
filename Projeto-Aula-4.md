@@ -1,0 +1,1 @@
+Este projeto foi desenvolvido com o intuito de automatizar o acompanhamento do treinamento de primatas não humanos frente a estímulos sonoros e entrega de recompensa quando realizados atividade de forma esperada.
